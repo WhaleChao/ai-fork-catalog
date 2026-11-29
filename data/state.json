@@ -131,7 +131,8 @@
     "WhaleChao/autoclip": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视…",
     "WhaleChao/pluely": "Pluely is the AI assistant that stays on top of everything you do. Live transcription, instant answers, meeting recaps and screen understanding in one…",
     "WhaleChao/figwright": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and a…",
-    "WhaleChao/innovation-lab-examples": "80+ production-ready AI agent examples in Python — build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A2A, LangCh…"
+    "WhaleChao/innovation-lab-examples": "80+ production-ready AI agent examples in Python — build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A2A, LangCh…",
+    "WhaleChao/agentconnect": "The open-source, multi-agent alternative to Claude Tag. @ any agent, wherever work happens, they work alongside your team, learning as they go."
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -190,6 +191,8 @@
     "WhaleChao/TensorFold",
     "WhaleChao/TradingAgents-astock",
     "WhaleChao/VidBee",
+    "WhaleChao/agentconnect",
+    "WhaleChao/aktools",
     "WhaleChao/amical",
     "WhaleChao/argent",
     "WhaleChao/audapolis",
@@ -234,6 +237,7 @@
     "WhaleChao/linkedin-mcp-server",
     "WhaleChao/llama-modchip",
     "WhaleChao/markdownify-mcp",
+    "WhaleChao/mcp-server-qdrant",
     "WhaleChao/mflux",
     "WhaleChao/minutes",
     "WhaleChao/mirobody",

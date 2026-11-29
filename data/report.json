@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-11-28T10:29:40+00:00",
+  "checked_at": "2026-11-29T10:26:30+00:00",
   "mode": "daily",
-  "owned_public_forks": 262,
+  "owned_public_forks": 265,
   "owned_public_projects": 12,
-  "owned_public_repositories": 274,
+  "owned_public_repositories": 277,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/cli-agent-orchestrator",
-    "WhaleChao/figwright",
-    "WhaleChao/innovation-lab-examples"
+    "WhaleChao/mcp-server-qdrant",
+    "WhaleChao/agentconnect",
+    "WhaleChao/aktools"
   ],
   "bootstrap_created_total": 30,
   "sync_issues": 0,
@@ -19,10 +19,12 @@
   "reference_actions": {
     "WhaleChao/adk-python": "已停用繼承的 Actions",
     "WhaleChao/agent-framework": "已停用繼承的 Actions",
+    "WhaleChao/agentconnect": "已停用繼承的 Actions",
     "WhaleChao/ai-berkshire": "已停用繼承的 Actions",
     "WhaleChao/ai-meeting-room": "已停用繼承的 Actions",
     "WhaleChao/AIHawk": "已停用繼承的 Actions",
     "WhaleChao/AiSOC": "已停用繼承的 Actions",
+    "WhaleChao/aktools": "已停用繼承的 Actions",
     "WhaleChao/all-set-tw": "已停用繼承的 Actions",
     "WhaleChao/amical": "已停用繼承的 Actions",
     "WhaleChao/anti-gambling-trader-tw": "已停用繼承的 Actions",
@@ -141,6 +143,7 @@
     "WhaleChao/markdownify-mcp": "已停用繼承的 Actions",
     "WhaleChao/math": "已停用繼承的 Actions",
     "WhaleChao/mcp-for-beginners": "已停用繼承的 Actions",
+    "WhaleChao/mcp-server-qdrant": "已停用繼承的 Actions",
     "WhaleChao/meetily": "已停用繼承的 Actions",
     "WhaleChao/mflux": "已停用繼承的 Actions",
     "WhaleChao/mike": "已停用繼承的 Actions",
