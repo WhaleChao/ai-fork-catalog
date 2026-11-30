@@ -132,7 +132,9 @@
     "WhaleChao/pluely": "Pluely is the AI assistant that stays on top of everything you do. Live transcription, instant answers, meeting recaps and screen understanding in one…",
     "WhaleChao/figwright": "Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and a…",
     "WhaleChao/innovation-lab-examples": "80+ production-ready AI agent examples in Python — build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A2A, LangCh…",
-    "WhaleChao/agentconnect": "The open-source, multi-agent alternative to Claude Tag. @ any agent, wherever work happens, they work alongside your team, learning as they go."
+    "WhaleChao/agentconnect": "The open-source, multi-agent alternative to Claude Tag. @ any agent, wherever work happens, they work alongside your team, learning as they go.",
+    "WhaleChao/crw": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible …",
+    "WhaleChao/SageAttention": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -187,6 +189,7 @@
     "WhaleChao/PI-Desktop",
     "WhaleChao/Portable-Local-Studio",
     "WhaleChao/Rapid-MLX",
+    "WhaleChao/SageAttention",
     "WhaleChao/StartLux-Decision",
     "WhaleChao/TensorFold",
     "WhaleChao/TradingAgents-astock",
@@ -208,6 +211,7 @@
     "WhaleChao/claude-code-local",
     "WhaleChao/cli-agent-orchestrator",
     "WhaleChao/crosspaste-desktop",
+    "WhaleChao/crw",
     "WhaleChao/dashboard-icons",
     "WhaleChao/davinci-resolve-mcp",
     "WhaleChao/dbhub",
@@ -282,6 +286,7 @@
     "WhaleChao/vocalinux",
     "WhaleChao/waku-agent",
     "WhaleChao/webclaw",
+    "WhaleChao/wenyan-mcp",
     "WhaleChao/whisper-ctranslate2",
     "WhaleChao/whisper-flow",
     "WhaleChao/x64dbg-mcp-server",
