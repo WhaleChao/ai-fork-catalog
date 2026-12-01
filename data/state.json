@@ -134,7 +134,10 @@
     "WhaleChao/innovation-lab-examples": "80+ production-ready AI agent examples in Python — build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A2A, LangCh…",
     "WhaleChao/agentconnect": "The open-source, multi-agent alternative to Claude Tag. @ any agent, wherever work happens, they work alongside your team, learning as they go.",
     "WhaleChao/crw": "Fast, lightweight Firecrawl/Tavily alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible …",
-    "WhaleChao/SageAttention": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics…"
+    "WhaleChao/SageAttention": "[ICLR2025, ICML2025, NeurIPS2025 Spotlight] Quantized Attention achieves speedup of 2-5x compared to FlashAttention, without losing end-to-end metrics…",
+    "WhaleChao/gflow-cli": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code,…",
+    "WhaleChao/LobsterAI": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins…",
+    "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -180,6 +183,7 @@
     "WhaleChao/KVCache-Factory",
     "WhaleChao/KiCAD-MCP-Server",
     "WhaleChao/LazyLLM",
+    "WhaleChao/LobsterAI",
     "WhaleChao/MOSS-Transcribe-Diarize",
     "WhaleChao/MROffice",
     "WhaleChao/MobileBuildMCP",
@@ -222,6 +226,7 @@
     "WhaleChao/figwright",
     "WhaleChao/finn",
     "WhaleChao/geti",
+    "WhaleChao/gflow-cli",
     "WhaleChao/ghidra-mcp",
     "WhaleChao/gitlab-mcp",
     "WhaleChao/google_workspace_mcp",
@@ -289,6 +294,7 @@
     "WhaleChao/wenyan-mcp",
     "WhaleChao/whisper-ctranslate2",
     "WhaleChao/whisper-flow",
+    "WhaleChao/worldmonitor",
     "WhaleChao/x64dbg-mcp-server",
     "WhaleChao/xerj",
     "WhaleChao/xllm"
