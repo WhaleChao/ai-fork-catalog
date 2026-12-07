@@ -1,18 +1,18 @@
 {
-  "checked_at": "2026-12-06T10:28:41+00:00",
+  "checked_at": "2026-12-07T11:40:06+00:00",
   "mode": "daily",
-  "owned_public_forks": 283,
+  "owned_public_forks": 286,
   "owned_public_projects": 12,
-  "owned_public_repositories": 295,
+  "owned_public_repositories": 298,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/blender-ai-mcp-addon-1",
-    "WhaleChao/mcp",
-    "WhaleChao/agent-landing-zone"
+    "WhaleChao/conductor",
+    "WhaleChao/mateclaw",
+    "WhaleChao/atlassian-mcp-server"
   ],
   "bootstrap_created_total": 30,
-  "sync_issues": 2,
-  "sync_conflicts": 1,
+  "sync_issues": 3,
+  "sync_conflicts": 2,
   "sync_errors": 1,
   "sync_skipped": 3,
   "token_permission_issues": [],
@@ -34,6 +34,7 @@
     "WhaleChao/argent": "已停用繼承的 Actions",
     "WhaleChao/argos-translate": "已停用繼承的 Actions",
     "WhaleChao/AssetOpsBench": "已停用繼承的 Actions",
+    "WhaleChao/atlassian-mcp-server": "已停用繼承的 Actions",
     "WhaleChao/audapolis": "已停用繼承的 Actions",
     "WhaleChao/Auto-Synced-Translated-Dubs": "已停用繼承的 Actions",
     "WhaleChao/autoclip": "已停用繼承的 Actions",
@@ -63,6 +64,7 @@
     "WhaleChao/Codewhale": "已停用繼承的 Actions",
     "WhaleChao/codex": "已停用繼承的 Actions",
     "WhaleChao/codex-security": "已停用繼承的 Actions",
+    "WhaleChao/conductor": "已停用繼承的 Actions",
     "WhaleChao/CowAgent": "已停用繼承的 Actions",
     "WhaleChao/crawl4ai": "已停用繼承的 Actions",
     "WhaleChao/crewAI": "已停用繼承的 Actions",
@@ -152,6 +154,7 @@
     "WhaleChao/LobsterAI": "已停用繼承的 Actions",
     "WhaleChao/local-llm": "已停用繼承的 Actions",
     "WhaleChao/markdownify-mcp": "已停用繼承的 Actions",
+    "WhaleChao/mateclaw": "已停用繼承的 Actions",
     "WhaleChao/math": "已停用繼承的 Actions",
     "WhaleChao/mcp": "已停用繼承的 Actions",
     "WhaleChao/mcp-for-beginners": "已停用繼承的 Actions",
@@ -298,9 +301,9 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-06T10:23:50.391479+00:00",
+      "checked_at": "2026-12-07T11:35:02.979711+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "cd4a2924a1dab022dea7761e6aef0ef3ce79065f",
+      "upstream_sha": "68b08b9d25b37ae7175e91073581acf1cbf95204",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -397,6 +400,7 @@
         "src/utils/api_truth.py",
         "src/utils/knowledge.py",
         "src/utils/media_analysis.py",
+        "src/utils/platform.py",
         "tests/live_auto_sync_settings_check.py",
         "tests/live_enum_settings_check.py",
         "tests/live_frame_capture_page_restore_validation.py",
@@ -416,18 +420,33 @@
         "tests/test_playhead_frame_capture.py",
         "tests/test_release_surface_drift.py",
         "tests/test_resolve_bridge.py",
+        "tests/test_scripting_lib_discovery.py",
         "tests/test_threaded_tool_dispatch.py",
         "tests/test_write_enforcement_ratchet.py"
       ],
       "status": "deferred",
       "reason": "二進位檔案衝突，保留原分支供人工檢查",
       "retryable": false
+    },
+    "WhaleChao/tradingview-mcp": {
+      "checked_at": "2026-12-07T11:39:11.853308+00:00",
+      "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
+      "upstream": "atilaahmettaner/tradingmcp",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "backup_url": "https://github.com/WhaleChao/tradingview-mcp/tree/backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "conflict_files": [],
+      "status": "deferred",
+      "reason": "沒有單一共同祖先，保留原分支供人工檢查",
+      "retryable": false
     }
   },
   "auto_merged_conflicts": 0,
   "issues": [
     "同步 WhaleChao/agent-framework：需處理：HTTP 403 Repository has been locked.",
-    "同步 WhaleChao/davinci-resolve-mcp：需處理：合併衝突（保留原分支；二進位檔案衝突，保留原分支供人工檢查）"
+    "同步 WhaleChao/davinci-resolve-mcp：需處理：合併衝突（保留原分支；二進位檔案衝突，保留原分支供人工檢查）",
+    "同步 WhaleChao/tradingview-mcp：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）"
   ],
   "ok": false
 }

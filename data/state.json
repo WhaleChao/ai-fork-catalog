@@ -112,7 +112,7 @@
     "WhaleChao/AssetOpsBench": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0…",
     "WhaleChao/mlx-tune": "Fine-tune LLMs on your Mac with Apple Silicon. SFT, DPO, GRPO, Vision, TTS, STT, Embedding, and OCR fine-tuning — natively on MLX. Unsloth-compatible …",
     "WhaleChao/cicada": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Wi…",
-    "WhaleChao/omniget": "Local MCP server that lets Claude Code, Codex, Cursor and Gemini CLI use your own computer and your own logged-in accounts: chats, feeds, browser, fil…",
+    "WhaleChao/omniget": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, C…",
     "WhaleChao/OpenOats": "A beautiful, minimal meeting recorder for Mac. Press Start, and after Stop you get Notes and a transcript in one markdown file. On-device, free and op…",
     "WhaleChao/Rapid-MLX": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable to…",
     "WhaleChao/osaurus": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built…",
@@ -140,10 +140,12 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 750 data APIs across 110 platforms, fr…",
+    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 816 data APIs across 114 platforms, fr…",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
-    "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…"
+    "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
+    "WhaleChao/atlassian-mcp-server": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Curso…",
+    "WhaleChao/mateclaw": "🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channel Support. Built on Spring AI Ali…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -211,6 +213,7 @@
     "WhaleChao/aktools",
     "WhaleChao/amical",
     "WhaleChao/argent",
+    "WhaleChao/atlassian-mcp-server",
     "WhaleChao/audapolis",
     "WhaleChao/autoclip",
     "WhaleChao/beta9",
@@ -226,6 +229,7 @@
     "WhaleChao/cicada",
     "WhaleChao/claude-code-local",
     "WhaleChao/cli-agent-orchestrator",
+    "WhaleChao/conductor",
     "WhaleChao/crosspaste-desktop",
     "WhaleChao/crw",
     "WhaleChao/dashboard-icons",
@@ -261,6 +265,7 @@
     "WhaleChao/linkedin-mcp-server",
     "WhaleChao/llama-modchip",
     "WhaleChao/markdownify-mcp",
+    "WhaleChao/mateclaw",
     "WhaleChao/mcp",
     "WhaleChao/mcp-server-qdrant",
     "WhaleChao/mflux",
@@ -357,9 +362,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-06T10:23:50.391479+00:00",
+      "checked_at": "2026-12-07T11:35:02.979711+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "cd4a2924a1dab022dea7761e6aef0ef3ce79065f",
+      "upstream_sha": "68b08b9d25b37ae7175e91073581acf1cbf95204",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -456,6 +461,7 @@
         "src/utils/api_truth.py",
         "src/utils/knowledge.py",
         "src/utils/media_analysis.py",
+        "src/utils/platform.py",
         "tests/live_auto_sync_settings_check.py",
         "tests/live_enum_settings_check.py",
         "tests/live_frame_capture_page_restore_validation.py",
@@ -475,11 +481,25 @@
         "tests/test_playhead_frame_capture.py",
         "tests/test_release_surface_drift.py",
         "tests/test_resolve_bridge.py",
+        "tests/test_scripting_lib_discovery.py",
         "tests/test_threaded_tool_dispatch.py",
         "tests/test_write_enforcement_ratchet.py"
       ],
       "status": "deferred",
       "reason": "二進位檔案衝突，保留原分支供人工檢查",
+      "retryable": false
+    },
+    "WhaleChao/tradingview-mcp": {
+      "checked_at": "2026-12-07T11:39:11.853308+00:00",
+      "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
+      "upstream": "atilaahmettaner/tradingmcp",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "backup_url": "https://github.com/WhaleChao/tradingview-mcp/tree/backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
+      "conflict_files": [],
+      "status": "deferred",
+      "reason": "沒有單一共同祖先，保留原分支供人工檢查",
       "retryable": false
     }
   }
