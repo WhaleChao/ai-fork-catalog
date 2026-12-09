@@ -2,7 +2,7 @@
   "bootstrap_complete": true,
   "generated_descriptions": {
     "WhaleChao/adk-python": "Python toolkit for building, evaluating and deploying AI agents.",
-    "WhaleChao/agent-framework": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
+    "WhaleChao/agent-framework": "Framework for building and orchestrating Python and .NET agents.",
     "WhaleChao/argos-translate": "Offline machine-translation library for Python applications.",
     "WhaleChao/bitsandbytes": "Low-bit quantization components for PyTorch language models.",
     "WhaleChao/camofox-browser": "Headless browser built for AI-agent web automation.",
@@ -148,7 +148,8 @@
     "WhaleChao/mateclaw": "🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills & Memory, Dream, and Multi-Channel Support. Built on Spring AI Ali…",
     "WhaleChao/AgenticX": "A unified, production-ready agent stack spanning the Python Agent Runtime, Near Desktop, and Enterprise. SDK + agx CLI + Studio, Meta-Agent orchestrat…",
     "WhaleChao/exllamav3": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
-    "WhaleChao/MTools": "All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Imag…"
+    "WhaleChao/MTools": "All-in-one, offline-first, Agent-friendly desktop toolbox with 160+ tools for image, video, audio, documents & dev, GPU-accelerated Local AI (LLM/Imag…",
+    "WhaleChao/google-analytics-mcp": "MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info vi…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -252,6 +253,7 @@
     "WhaleChao/gflow-cli",
     "WhaleChao/ghidra-mcp",
     "WhaleChao/gitlab-mcp",
+    "WhaleChao/google-analytics-mcp",
     "WhaleChao/google_workspace_mcp",
     "WhaleChao/gortex",
     "WhaleChao/harnessrouter",
@@ -368,9 +370,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-08T13:15:46.634762+00:00",
+      "checked_at": "2026-12-09T14:52:32.301004+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "1576aaed199df10b085478818f468ea969e716c9",
+      "upstream_sha": "b3f66c724a6a182568d9b691456993159f467576",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -497,17 +499,25 @@
         "src/analysis_dashboard.py",
         "src/granular/common.py",
         "src/server.py",
+        "src/utils/actor_identity.py",
+        "src/utils/analysis_runs.py",
         "src/utils/analysis_store.py",
         "src/utils/api_truth.py",
+        "src/utils/confirm_tokens.py",
         "src/utils/destructive_hook.py",
         "src/utils/edit_engine.py",
+        "src/utils/execution_lifecycle.py",
         "src/utils/execution_trace.py",
         "src/utils/fusion_group_settings.py",
         "src/utils/grade_loop.py",
         "src/utils/knowledge.py",
+        "src/utils/mcp_transport.py",
         "src/utils/media_analysis.py",
         "src/utils/platform.py",
+        "src/utils/timeline_brain_db.py",
         "src/utils/timeline_versioning.py",
+        "tests/__init__.py",
+        "tests/_envelope_helpers.py",
         "tests/live_auto_sync_settings_check.py",
         "tests/live_enum_settings_check.py",
         "tests/live_frame_capture_page_restore_validation.py",
@@ -538,7 +548,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-08T13:20:06.709147+00:00",
+      "checked_at": "2026-12-09T14:56:53.073034+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",

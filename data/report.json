@@ -1,19 +1,17 @@
 {
-  "checked_at": "2026-12-08T13:21:01+00:00",
+  "checked_at": "2026-12-09T14:57:44+00:00",
   "mode": "daily",
-  "owned_public_forks": 289,
+  "owned_public_forks": 292,
   "owned_public_projects": 12,
-  "owned_public_repositories": 301,
-  "created": 3,
+  "owned_public_repositories": 304,
+  "created": 1,
   "created_repositories": [
-    "WhaleChao/MTools",
-    "WhaleChao/exllamav3",
-    "WhaleChao/AgenticX"
+    "WhaleChao/google-analytics-mcp"
   ],
   "bootstrap_created_total": 30,
-  "sync_issues": 3,
+  "sync_issues": 2,
   "sync_conflicts": 2,
-  "sync_errors": 1,
+  "sync_errors": 0,
   "sync_skipped": 3,
   "token_permission_issues": [],
   "reference_actions": {
@@ -67,6 +65,8 @@
     "WhaleChao/codex-security": "已停用繼承的 Actions",
     "WhaleChao/conductor": "已停用繼承的 Actions",
     "WhaleChao/CowAgent": "已停用繼承的 Actions",
+    "WhaleChao/CRAFT-hand-3d-print-files": "本次停用繼承的 Actions",
+    "WhaleChao/CRAFT-Hand_API": "本次停用繼承的 Actions",
     "WhaleChao/crawl4ai": "已停用繼承的 Actions",
     "WhaleChao/crewAI": "已停用繼承的 Actions",
     "WhaleChao/crosspaste-desktop": "已停用繼承的 Actions",
@@ -107,6 +107,7 @@
     "WhaleChao/ghidra-mcp": "已停用繼承的 Actions",
     "WhaleChao/github-mcp-server": "已停用繼承的 Actions",
     "WhaleChao/gitlab-mcp": "已停用繼承的 Actions",
+    "WhaleChao/google-analytics-mcp": "已停用繼承的 Actions",
     "WhaleChao/google-translate-php": "已停用繼承的 Actions",
     "WhaleChao/google_workspace_mcp": "已停用繼承的 Actions",
     "WhaleChao/gortex": "已停用繼承的 Actions",
@@ -304,9 +305,9 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-08T13:15:46.634762+00:00",
+      "checked_at": "2026-12-09T14:52:32.301004+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "1576aaed199df10b085478818f468ea969e716c9",
+      "upstream_sha": "b3f66c724a6a182568d9b691456993159f467576",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -433,17 +434,25 @@
         "src/analysis_dashboard.py",
         "src/granular/common.py",
         "src/server.py",
+        "src/utils/actor_identity.py",
+        "src/utils/analysis_runs.py",
         "src/utils/analysis_store.py",
         "src/utils/api_truth.py",
+        "src/utils/confirm_tokens.py",
         "src/utils/destructive_hook.py",
         "src/utils/edit_engine.py",
+        "src/utils/execution_lifecycle.py",
         "src/utils/execution_trace.py",
         "src/utils/fusion_group_settings.py",
         "src/utils/grade_loop.py",
         "src/utils/knowledge.py",
+        "src/utils/mcp_transport.py",
         "src/utils/media_analysis.py",
         "src/utils/platform.py",
+        "src/utils/timeline_brain_db.py",
         "src/utils/timeline_versioning.py",
+        "tests/__init__.py",
+        "tests/_envelope_helpers.py",
         "tests/live_auto_sync_settings_check.py",
         "tests/live_enum_settings_check.py",
         "tests/live_frame_capture_page_restore_validation.py",
@@ -474,7 +483,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-08T13:20:06.709147+00:00",
+      "checked_at": "2026-12-09T14:56:53.073034+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -490,9 +499,8 @@
   },
   "auto_merged_conflicts": 0,
   "issues": [
-    "同步 WhaleChao/agent-framework：需處理：HTTP 403 Repository has been locked.",
     "同步 WhaleChao/davinci-resolve-mcp：需處理：合併衝突（保留原分支；二進位檔案衝突，保留原分支供人工檢查）",
     "同步 WhaleChao/tradingview-mcp：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）"
   ],
-  "ok": false
+  "ok": true
 }
