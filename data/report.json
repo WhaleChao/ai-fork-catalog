@@ -1,19 +1,15 @@
 {
-  "checked_at": "2026-12-15T21:47:39+00:00",
+  "checked_at": "2026-12-16T13:37:33+00:00",
   "mode": "daily",
-  "owned_public_forks": 307,
+  "owned_public_forks": 308,
   "owned_public_projects": 12,
-  "owned_public_repositories": 319,
-  "created": 3,
-  "created_repositories": [
-    "WhaleChao/tabularis",
-    "WhaleChao/arcade-mcp",
-    "WhaleChao/LightAgent"
-  ],
+  "owned_public_repositories": 320,
+  "created": 0,
+  "created_repositories": [],
   "bootstrap_created_total": 30,
-  "sync_issues": 2,
+  "sync_issues": 3,
   "sync_conflicts": 2,
-  "sync_errors": 0,
+  "sync_errors": 1,
   "sync_skipped": 3,
   "token_permission_issues": [],
   "reference_actions": {
@@ -247,6 +243,7 @@
     "WhaleChao/pydantic-ai": "已停用繼承的 Actions",
     "WhaleChao/python-sdk": "已停用繼承的 Actions",
     "WhaleChao/pyvideotrans": "已停用繼承的 Actions",
+    "WhaleChao/Qwen4-Max-Astra": "需處理：Actions 分類失敗，未同步：HTTP 404 No common ancestor between chang416:main and main.",
     "WhaleChao/radar": "已停用繼承的 Actions",
     "WhaleChao/Rapid-MLX": "已停用繼承的 Actions",
     "WhaleChao/RealtimeSTT": "已停用繼承的 Actions",
@@ -322,13 +319,14 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-15T21:42:28.092907+00:00",
+      "checked_at": "2026-12-16T13:32:16.471088+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "upstream_sha": "e360b584d6c60a25826fa3dae9c4bfbbed2b3f63",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
+      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -975,7 +973,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-15T21:46:48.936763+00:00",
+      "checked_at": "2026-12-16T13:36:44.056495+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -992,7 +990,8 @@
   "auto_merged_conflicts": 0,
   "issues": [
     "同步 WhaleChao/davinci-resolve-mcp：需處理：合併衝突（保留原分支；二進位檔案衝突，保留原分支供人工檢查）",
+    "同步 WhaleChao/Qwen4-Max-Astra：需處理：Actions 分類失敗，未同步：HTTP 404 No common ancestor between chang416:main and main.",
     "同步 WhaleChao/tradingview-mcp：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）"
   ],
-  "ok": true
+  "ok": false
 }

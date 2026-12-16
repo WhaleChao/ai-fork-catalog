@@ -159,7 +159,8 @@
     "WhaleChao/terravision": "Cloud architecture diagrams in both directions: AI prompt or JSON to diagram, diagram to Terraform via MCP server, and Terraform to diagram via CLI or…",
     "WhaleChao/arcade-mcp": "MCP Server Framework and Tool Development library for building custom capabilities into agents.",
     "WhaleChao/LightAgent": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaborat…",
-    "WhaleChao/tabularis": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP ser…"
+    "WhaleChao/tabularis": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP ser…",
+    "WhaleChao/Qwen4-Max-Astra": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs ／ 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× P…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -395,13 +396,14 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-15T21:42:28.092907+00:00",
+      "checked_at": "2026-12-16T13:32:16.471088+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "upstream_sha": "e360b584d6c60a25826fa3dae9c4bfbbed2b3f63",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
+      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -1048,7 +1050,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-15T21:46:48.936763+00:00",
+      "checked_at": "2026-12-16T13:36:44.056495+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
