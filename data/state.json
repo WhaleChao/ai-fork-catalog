@@ -162,7 +162,9 @@
     "WhaleChao/tabularis": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP ser…",
     "WhaleChao/Qwen4-Max-Astra": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs ／ 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× P…",
     "WhaleChao/AutoRAG": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, em…",
-    "WhaleChao/Awwwards-mcp": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites…"
+    "WhaleChao/Awwwards-mcp": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites…",
+    "WhaleChao/fast-anything": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the …",
+    "WhaleChao/Unreal_mcp": "EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects a…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -225,12 +227,14 @@
     "WhaleChao/OpenOSINT",
     "WhaleChao/OpenOats",
     "WhaleChao/PI-Desktop",
+    "WhaleChao/PhoneClaw",
     "WhaleChao/Portable-Local-Studio",
     "WhaleChao/Rapid-MLX",
     "WhaleChao/SageAttention",
     "WhaleChao/StartLux-Decision",
     "WhaleChao/TensorFold",
     "WhaleChao/TradingAgents-astock",
+    "WhaleChao/Unreal_mcp",
     "WhaleChao/VidBee",
     "WhaleChao/WinShun",
     "WhaleChao/agent-landing-zone",
@@ -269,6 +273,7 @@
     "WhaleChao/everyinfra-agent-plugins",
     "WhaleChao/excel-mcp-server",
     "WhaleChao/exllamav3",
+    "WhaleChao/fast-anything",
     "WhaleChao/ffmpeg-skill",
     "WhaleChao/figwright",
     "WhaleChao/finn",
@@ -401,9 +406,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-17T08:30:00.486054+00:00",
+      "checked_at": "2026-12-18T08:16:02.389176+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "46b7193cdb25e63624a312e4ca56770cfff442dd",
+      "upstream_sha": "b9ebf7b125444474ee2a1e84c0d9b57bcce37a06",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -984,6 +989,7 @@
         "tests/test_media_pool_folder_ids.py",
         "tests/test_media_pool_walk.py",
         "tests/test_media_template_capture_saves_first.py",
+        "tests/test_mix_plan.py",
         "tests/test_multicam_setup.py",
         "tests/test_negative_index_refused.py",
         "tests/test_no_caller_code_execution.py",
@@ -1054,7 +1060,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-17T08:34:27.409455+00:00",
+      "checked_at": "2026-12-18T08:20:22.542471+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",

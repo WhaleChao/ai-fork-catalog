@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-17T08:35:17+00:00",
+  "checked_at": "2026-12-18T08:21:12+00:00",
   "mode": "daily",
-  "owned_public_forks": 311,
+  "owned_public_forks": 314,
   "owned_public_projects": 12,
-  "owned_public_repositories": 323,
+  "owned_public_repositories": 326,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/AutoRAG",
-    "WhaleChao/12306-mcp",
-    "WhaleChao/Awwwards-mcp"
+    "WhaleChao/fast-anything",
+    "WhaleChao/PhoneClaw",
+    "WhaleChao/Unreal_mcp"
   ],
   "bootstrap_created_total": 30,
   "sync_issues": 3,
@@ -97,6 +97,7 @@
     "WhaleChao/excel-mcp-server": "已停用繼承的 Actions",
     "WhaleChao/exllamav3": "已停用繼承的 Actions",
     "WhaleChao/fanyi": "已停用繼承的 Actions",
+    "WhaleChao/fast-anything": "已停用繼承的 Actions",
     "WhaleChao/FastDeploy": "已停用繼承的 Actions",
     "WhaleChao/faster-whisper": "已停用繼承的 Actions",
     "WhaleChao/fastmcp": "已停用繼承的 Actions",
@@ -236,6 +237,7 @@
     "WhaleChao/parallax": "已停用繼承的 Actions",
     "WhaleChao/PDFMathTranslate": "已停用繼承的 Actions",
     "WhaleChao/pg-aiguide": "已停用繼承的 Actions",
+    "WhaleChao/PhoneClaw": "已停用繼承的 Actions",
     "WhaleChao/PhotoGIMP": "已停用繼承的 Actions",
     "WhaleChao/PI-Desktop": "已停用繼承的 Actions",
     "WhaleChao/pi-ds4": "已停用繼承的 Actions",
@@ -295,6 +297,7 @@
     "WhaleChao/tw-legal-rag": "已停用繼承的 Actions",
     "WhaleChao/typesafe-computer-use": "已停用繼承的 Actions",
     "WhaleChao/typewhisper-mac": "已停用繼承的 Actions",
+    "WhaleChao/Unreal_mcp": "已停用繼承的 Actions",
     "WhaleChao/unstructured": "已停用繼承的 Actions",
     "WhaleChao/vexa": "已停用繼承的 Actions",
     "WhaleChao/VibeVoice": "已停用繼承的 Actions",
@@ -326,9 +329,9 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-17T08:30:00.486054+00:00",
+      "checked_at": "2026-12-18T08:16:02.389176+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "46b7193cdb25e63624a312e4ca56770cfff442dd",
+      "upstream_sha": "b9ebf7b125444474ee2a1e84c0d9b57bcce37a06",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -909,6 +912,7 @@
         "tests/test_media_pool_folder_ids.py",
         "tests/test_media_pool_walk.py",
         "tests/test_media_template_capture_saves_first.py",
+        "tests/test_mix_plan.py",
         "tests/test_multicam_setup.py",
         "tests/test_negative_index_refused.py",
         "tests/test_no_caller_code_execution.py",
@@ -979,7 +983,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-17T08:34:27.409455+00:00",
+      "checked_at": "2026-12-18T08:20:22.542471+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
