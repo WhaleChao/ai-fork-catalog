@@ -117,7 +117,7 @@
     "WhaleChao/Rapid-MLX": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable to…",
     "WhaleChao/osaurus": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built…",
     "WhaleChao/bla": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQL…",
-    "WhaleChao/llama-modchip": "Zero-GPU CPU inference for 26B-284B MoE models (Inkling-2-Mini Monza-RS v3, Qwen3.8 176.5B, DeepSeek-V4 284B, Nemotron-30B) + AVX-512 Fusion & RouteCr…",
+    "WhaleChao/llama-modchip": "Zero-GPU CPU and hybrid inference for 26B-763B MoE models (DeepSeek-V4.1 763B in 64 GB RAM, Qwen4, Qwen3.8 176B, Nemotron-30B, Monza-RS v3) with CPU-R…",
     "WhaleChao/vocalinux": "Free, open-source, 100% offline voice dictation for Linux. Speak and type anywhere via whisper.cpp, Whisper & VOSK engines, GPU-accelerated, works on …",
     "WhaleChao/KiCAD-MCP-Server": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for p…",
     "WhaleChao/x64dbg-mcp-server": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP…",
@@ -161,9 +161,9 @@
     "WhaleChao/LightAgent": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaborat…",
     "WhaleChao/tabularis": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP ser…",
     "WhaleChao/Qwen4-Max-Astra": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs ／ 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× P…",
-    "WhaleChao/AutoRAG": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, em…",
+    "WhaleChao/AutoRAG": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no D…",
     "WhaleChao/Awwwards-mcp": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites…",
-    "WhaleChao/fast-anything": "Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the …",
+    "WhaleChao/fast-anything": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agen…",
     "WhaleChao/Unreal_mcp": "EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects a…"
   },
   "bootstrap_created": [
@@ -248,6 +248,7 @@
     "WhaleChao/atlassian-mcp-server",
     "WhaleChao/audapolis",
     "WhaleChao/autoclip",
+    "WhaleChao/basalt",
     "WhaleChao/beta9",
     "WhaleChao/bla",
     "WhaleChao/blender-ai-mcp-addon",
@@ -305,6 +306,7 @@
     "WhaleChao/markdownify-mcp",
     "WhaleChao/mateclaw",
     "WhaleChao/mcp",
+    "WhaleChao/mcp-brasil",
     "WhaleChao/mcp-server-qdrant",
     "WhaleChao/mflux",
     "WhaleChao/minutes",
@@ -406,9 +408,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-18T08:16:02.389176+00:00",
+      "checked_at": "2026-12-19T07:57:30.920754+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "b9ebf7b125444474ee2a1e84c0d9b57bcce37a06",
+      "upstream_sha": "f5071a298f4d8d76fab285832a1f420206f81a3c",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -1060,7 +1062,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-18T08:20:22.542471+00:00",
+      "checked_at": "2026-12-19T08:01:57.983155+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1068,6 +1070,19 @@
       "backup_branch": "backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "backup_url": "https://github.com/WhaleChao/tradingview-mcp/tree/backup/auto-sync/c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "unchanged_conflict": true,
+      "conflict_files": [],
+      "status": "deferred",
+      "reason": "沒有單一共同祖先，保留原分支供人工檢查",
+      "retryable": false
+    },
+    "WhaleChao/llama-modchip": {
+      "checked_at": "2026-12-19T07:59:21.217795+00:00",
+      "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
+      "upstream_sha": "65b6804ed586817b937b903d292ae792f12dc3b6",
+      "upstream": "synchopate/llama-modchip",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
+      "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
