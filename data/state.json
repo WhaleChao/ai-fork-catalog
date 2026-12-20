@@ -140,7 +140,7 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 871 data APIs across 121 platforms, fr…",
+    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 873 data APIs across 121 platforms, fr…",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
     "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
@@ -201,6 +201,7 @@
   "bootstrap_day": "2026-09-13",
   "reference_actions_forks": [
     "WhaleChao/12306-mcp",
+    "WhaleChao/1CatRT",
     "WhaleChao/ACE-Music-V1-Flash",
     "WhaleChao/AgenticX",
     "WhaleChao/AiSOC",
@@ -265,6 +266,7 @@
     "WhaleChao/conductor",
     "WhaleChao/covex-neuron",
     "WhaleChao/crosspaste-desktop",
+    "WhaleChao/crucible",
     "WhaleChao/crw",
     "WhaleChao/dashboard-icons",
     "WhaleChao/davinci-resolve-mcp",
@@ -320,6 +322,7 @@
     "WhaleChao/mongodb-mcp-server",
     "WhaleChao/muesli",
     "WhaleChao/murmure",
+    "WhaleChao/mysql_mcp_server",
     "WhaleChao/n8n-mcp",
     "WhaleChao/neural-compressor",
     "WhaleChao/nexting",
@@ -408,9 +411,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-19T07:57:30.920754+00:00",
+      "checked_at": "2026-12-20T08:09:27.368432+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "f5071a298f4d8d76fab285832a1f420206f81a3c",
+      "upstream_sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -1062,7 +1065,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-19T08:01:57.983155+00:00",
+      "checked_at": "2026-12-20T08:13:52.003423+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1076,13 +1079,14 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-19T07:59:21.217795+00:00",
+      "checked_at": "2026-12-20T08:11:15.965883+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "65b6804ed586817b937b903d292ae792f12dc3b6",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
+      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
