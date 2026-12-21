@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-20T08:14:40+00:00",
+  "checked_at": "2026-12-21T09:01:33+00:00",
   "mode": "daily",
-  "owned_public_forks": 320,
+  "owned_public_forks": 323,
   "owned_public_projects": 12,
-  "owned_public_repositories": 332,
+  "owned_public_repositories": 335,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/mysql_mcp_server",
-    "WhaleChao/1CatRT",
-    "WhaleChao/crucible"
+    "WhaleChao/FinanceToolkit",
+    "WhaleChao/shift",
+    "WhaleChao/scansci-pdf"
   ],
   "bootstrap_created_total": 30,
   "sync_issues": 4,
@@ -106,6 +106,7 @@
     "WhaleChao/fastmcp": "已停用繼承的 Actions",
     "WhaleChao/ffmpeg-skill": "已停用繼承的 Actions",
     "WhaleChao/figwright": "已停用繼承的 Actions",
+    "WhaleChao/FinanceToolkit": "已停用繼承的 Actions",
     "WhaleChao/financial-services": "已停用繼承的 Actions",
     "WhaleChao/finn": "已停用繼承的 Actions",
     "WhaleChao/firecrawl-mcp-server": "已停用繼承的 Actions",
@@ -271,10 +272,12 @@
     "WhaleChao/RTranslator": "已停用繼承的 Actions",
     "WhaleChao/ruflo": "已停用繼承的 Actions",
     "WhaleChao/SageAttention": "已停用繼承的 Actions",
+    "WhaleChao/scansci-pdf": "已停用繼承的 Actions",
     "WhaleChao/search2ai": "已停用繼承的 Actions",
     "WhaleChao/SenseVoice": "已停用繼承的 Actions",
     "WhaleChao/sglang": "已停用繼承的 Actions",
     "WhaleChao/sherpa-onnx": "已停用繼承的 Actions",
+    "WhaleChao/shift": "已停用繼承的 Actions",
     "WhaleChao/shimmy": "保留 Actions：含 14 個獨立提交",
     "WhaleChao/skills": "已停用繼承的 Actions",
     "WhaleChao/solomd": "已停用繼承的 Actions",
@@ -335,13 +338,14 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-20T08:09:27.368432+00:00",
+      "checked_at": "2026-12-21T08:56:09.916544+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "upstream_sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
+      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -989,21 +993,20 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-20T08:11:15.965883+00:00",
+      "checked_at": "2026-12-21T08:57:58.975550+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
-      "upstream_sha": "65b6804ed586817b937b903d292ae792f12dc3b6",
+      "upstream_sha": "7b3ebc44f6887ed2256729f0e47211cbfaef766b",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
-      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-20T08:13:52.003423+00:00",
+      "checked_at": "2026-12-21T09:00:38.091793+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
