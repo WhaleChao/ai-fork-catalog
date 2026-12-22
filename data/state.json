@@ -140,7 +140,7 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 873 data APIs across 121 platforms, fr…",
+    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 1,151 data APIs across 139 platforms, …",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
     "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
@@ -161,12 +161,14 @@
     "WhaleChao/LightAgent": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaborat…",
     "WhaleChao/tabularis": "Tabularis is an open-source SQL workspace for MySQL/MariaDB, SQLite and PostgreSQL, with 30+ additional drivers available through plugins. Its MCP ser…",
     "WhaleChao/Qwen4-Max-Astra": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs ／ 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× P…",
-    "WhaleChao/AutoRAG": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no D…",
+    "WhaleChao/AutoRAG": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack,…",
     "WhaleChao/Awwwards-mcp": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites…",
     "WhaleChao/fast-anything": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agen…",
     "WhaleChao/Unreal_mcp": "EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects a…",
     "WhaleChao/FinanceToolkit": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, optio…",
-    "WhaleChao/shift": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, …"
+    "WhaleChao/shift": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, …",
+    "WhaleChao/pydantic-deepagents": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent team…",
+    "WhaleChao/qvac": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P in…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -228,6 +230,7 @@
     "WhaleChao/MobileBuildMCP",
     "WhaleChao/OTel",
     "WhaleChao/Observer",
+    "WhaleChao/OpenNMT-py",
     "WhaleChao/OpenOSINT",
     "WhaleChao/OpenOats",
     "WhaleChao/PI-Desktop",
@@ -343,6 +346,8 @@
     "WhaleChao/parallax",
     "WhaleChao/pg-aiguide",
     "WhaleChao/pluely",
+    "WhaleChao/pydantic-deepagents",
+    "WhaleChao/qvac",
     "WhaleChao/radar",
     "WhaleChao/ripwire",
     "WhaleChao/rtp-llm",
@@ -416,7 +421,7 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-21T08:56:09.916544+00:00",
+      "checked_at": "2026-12-22T08:55:45.890296+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "upstream_sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
       "upstream": "samuelgursky/davinci-resolve-mcp",
@@ -1071,7 +1076,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-21T09:00:38.091793+00:00",
+      "checked_at": "2026-12-22T09:00:16.939410+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1085,13 +1090,14 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-21T08:57:58.975550+00:00",
+      "checked_at": "2026-12-22T08:57:33.938360+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "7b3ebc44f6887ed2256729f0e47211cbfaef766b",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
+      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
