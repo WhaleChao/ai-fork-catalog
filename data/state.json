@@ -122,7 +122,7 @@
     "WhaleChao/KiCAD-MCP-Server": "KiCAD MCP is a Model Context Protocol (MCP) implementation that enables Large Language Models (LLMs) like Claude to directly interact with KiCAD for p…",
     "WhaleChao/x64dbg-mcp-server": "x64dbg-MCP Server is a native MCP (Model Context Protocol) plugin for x64dbg that exposes the debugger's full functionality over HTTP. Connect any MCP…",
     "WhaleChao/blender-ai-mcp-addon": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
-    "WhaleChao/gortex": "Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every…",
+    "WhaleChao/gortex": "Fast code graph and code intelligence with real-time updates. Connect code, infrastructure, docs across multiple repositories and worktrees. One local…",
     "WhaleChao/MROffice": "MR Office is now part of MRNote → github.com/mrnote-ai/MRNote. The open-source editors closest to Microsoft Office (documents, spreadsheets, presentat…",
     "WhaleChao/OpenOSINT": "Open-source OSINT agent: 21 public-source tools behind natural-language chat, an MCP server and a Claude Code plugin. Passive by default, no keys to s…",
     "WhaleChao/mirobody": "Mirror your body in data. One standard, every source, one complete picture of you: a self-hosted health record built from lab reports, wearables and g…",
@@ -168,7 +168,9 @@
     "WhaleChao/FinanceToolkit": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, optio…",
     "WhaleChao/shift": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, …",
     "WhaleChao/pydantic-deepagents": "Open-source, self-hosted Claude Code - a terminal AI assistant and the Python framework behind it. Tool-calling, sandboxed execution, multi-agent team…",
-    "WhaleChao/qvac": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P in…"
+    "WhaleChao/qvac": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P in…",
+    "WhaleChao/anymd": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, t…",
+    "WhaleChao/digital-oracle": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarke…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -249,6 +251,7 @@
     "WhaleChao/agentconnect",
     "WhaleChao/aktools",
     "WhaleChao/amical",
+    "WhaleChao/anymd",
     "WhaleChao/arcade-mcp",
     "WhaleChao/argent",
     "WhaleChao/aseprite-mcp",
@@ -277,6 +280,7 @@
     "WhaleChao/dashboard-icons",
     "WhaleChao/davinci-resolve-mcp",
     "WhaleChao/dbhub",
+    "WhaleChao/digital-oracle",
     "WhaleChao/distributed-llama",
     "WhaleChao/dsnote",
     "WhaleChao/everyinfra-agent-plugins",
@@ -351,6 +355,7 @@
     "WhaleChao/radar",
     "WhaleChao/ripwire",
     "WhaleChao/rtp-llm",
+    "WhaleChao/rustyard",
     "WhaleChao/scansci-pdf",
     "WhaleChao/search2ai",
     "WhaleChao/shift",
@@ -421,14 +426,13 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-22T08:55:45.890296+00:00",
+      "checked_at": "2026-12-23T08:52:01.824680+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
+      "upstream_sha": "77f981d18f1d706bd0c60210c756c0e75c7aed73",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -464,6 +468,7 @@
         "bin/davinci-resolve-advanced-mcp.mjs",
         "bin/davinci-resolve-mcp.mjs",
         "bin/node-floor.mjs",
+        "docs/README.md",
         "docs/SKILL.md",
         "docs/authoring/fuse-dctl-authoring.md",
         "docs/authoring/script-plugin-authoring.md",
@@ -618,6 +623,7 @@
         "resolve-advanced/test/safe-file-names.test.mjs",
         "resolve-advanced/test/server-smoke.test.mjs",
         "resolve-advanced/test/spawn-guard.test.mjs",
+        "resolve-advanced/test/subtitle-db.test.mjs",
         "resolve-advanced/test/subtitle-style.test.mjs",
         "resolve-advanced/test/subtitle-timeline.test.mjs",
         "resolve-advanced/test/verify-grade.test.mjs",
@@ -1076,7 +1082,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-22T09:00:16.939410+00:00",
+      "checked_at": "2026-12-23T08:56:52.958994+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1090,7 +1096,7 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-22T08:57:33.938360+00:00",
+      "checked_at": "2026-12-23T08:54:01.551140+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "7b3ebc44f6887ed2256729f0e47211cbfaef766b",
       "upstream": "synchopate/llama-modchip",

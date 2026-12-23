@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-22T09:01:10+00:00",
+  "checked_at": "2026-12-23T08:57:48+00:00",
   "mode": "daily",
-  "owned_public_forks": 326,
+  "owned_public_forks": 329,
   "owned_public_projects": 12,
-  "owned_public_repositories": 338,
+  "owned_public_repositories": 341,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/qvac",
-    "WhaleChao/OpenNMT-py",
-    "WhaleChao/pydantic-deepagents"
+    "WhaleChao/rustyard",
+    "WhaleChao/anymd",
+    "WhaleChao/digital-oracle"
   ],
   "bootstrap_created_total": 30,
   "sync_issues": 4,
@@ -34,6 +34,7 @@
     "WhaleChao/all-set-tw": "已停用繼承的 Actions",
     "WhaleChao/amical": "已停用繼承的 Actions",
     "WhaleChao/anti-gambling-trader-tw": "已停用繼承的 Actions",
+    "WhaleChao/anymd": "已停用繼承的 Actions",
     "WhaleChao/AnyPS5": "已停用繼承的 Actions",
     "WhaleChao/apify-mcp-server": "已停用繼承的 Actions",
     "WhaleChao/arcade-mcp": "已停用繼承的 Actions",
@@ -89,6 +90,7 @@
     "WhaleChao/davinci-resolve-mcp": "已停用繼承的 Actions",
     "WhaleChao/dbhub": "已停用繼承的 Actions",
     "WhaleChao/deepl-python": "已停用繼承的 Actions",
+    "WhaleChao/digital-oracle": "已停用繼承的 Actions",
     "WhaleChao/distributed-llama": "已停用繼承的 Actions",
     "WhaleChao/django-modeltranslation": "已停用繼承的 Actions",
     "WhaleChao/Douyin_TikTok_Download_API": "已停用繼承的 Actions",
@@ -274,6 +276,7 @@
     "WhaleChao/rtp-llm": "已停用繼承的 Actions",
     "WhaleChao/RTranslator": "已停用繼承的 Actions",
     "WhaleChao/ruflo": "已停用繼承的 Actions",
+    "WhaleChao/rustyard": "已停用繼承的 Actions",
     "WhaleChao/SageAttention": "已停用繼承的 Actions",
     "WhaleChao/scansci-pdf": "已停用繼承的 Actions",
     "WhaleChao/search2ai": "已停用繼承的 Actions",
@@ -341,14 +344,13 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-22T08:55:45.890296+00:00",
+      "checked_at": "2026-12-23T08:52:01.824680+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "0b150f773b4edbbf5e9944a76c6fc0c430107828",
+      "upstream_sha": "77f981d18f1d706bd0c60210c756c0e75c7aed73",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -384,6 +386,7 @@
         "bin/davinci-resolve-advanced-mcp.mjs",
         "bin/davinci-resolve-mcp.mjs",
         "bin/node-floor.mjs",
+        "docs/README.md",
         "docs/SKILL.md",
         "docs/authoring/fuse-dctl-authoring.md",
         "docs/authoring/script-plugin-authoring.md",
@@ -538,6 +541,7 @@
         "resolve-advanced/test/safe-file-names.test.mjs",
         "resolve-advanced/test/server-smoke.test.mjs",
         "resolve-advanced/test/spawn-guard.test.mjs",
+        "resolve-advanced/test/subtitle-db.test.mjs",
         "resolve-advanced/test/subtitle-style.test.mjs",
         "resolve-advanced/test/subtitle-timeline.test.mjs",
         "resolve-advanced/test/verify-grade.test.mjs",
@@ -996,7 +1000,7 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-22T08:57:33.938360+00:00",
+      "checked_at": "2026-12-23T08:54:01.551140+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "7b3ebc44f6887ed2256729f0e47211cbfaef766b",
       "upstream": "synchopate/llama-modchip",
@@ -1010,7 +1014,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-22T09:00:16.939410+00:00",
+      "checked_at": "2026-12-23T08:56:52.958994+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
