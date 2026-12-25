@@ -140,7 +140,7 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "EveryInfra MCP server & agent plugin: scraper API for TikTok, Instagram, Amazon, YouTube, Xiaohongshu & Douyin. 1,595 data APIs across 156 platforms, …",
+    "WhaleChao/everyinfra-agent-plugins": "Official EveryInfra Remote MCP Server & Agent Plugin: social media scraping, e-commerce, maps & web search across 171 platforms (1,753 structured APIs…",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
     "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
@@ -171,9 +171,11 @@
     "WhaleChao/qvac": "Open-source local AI SDK - run AI on-device with no cloud, no API keys. Supports GGUF, RAG, image, music, and video generation, speech-to-text, P2P in…",
     "WhaleChao/anymd": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, t…",
     "WhaleChao/digital-oracle": "Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarke…",
-    "WhaleChao/magic-mcp": "The 21st MCP server for your editor, formerly Magic MCP. Find real UI with its code, show options, check the UI your agent wrote: the 21st MCP server …",
+    "WhaleChao/magic-mcp": "Give your agent taste. The 21st MCP server for your editor, formerly Magic MCP: find real UI with its code, show options, check the UI your agent wrot…",
     "WhaleChao/mainplane": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your …",
-    "WhaleChao/usb-rea": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server…"
+    "WhaleChao/usb-rea": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server…",
+    "WhaleChao/Cybermes": "Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning skills, and multi-model LLM orc…",
+    "WhaleChao/Panache": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -219,6 +221,7 @@
     "WhaleChao/Awwwards-mcp",
     "WhaleChao/BotSharp",
     "WhaleChao/Codewhale",
+    "WhaleChao/Cybermes",
     "WhaleChao/FinanceToolkit",
     "WhaleChao/Fun-ASR",
     "WhaleChao/GPA",
@@ -239,6 +242,7 @@
     "WhaleChao/OpenOSINT",
     "WhaleChao/OpenOats",
     "WhaleChao/PI-Desktop",
+    "WhaleChao/Panache",
     "WhaleChao/PhoneClaw",
     "WhaleChao/Portable-Local-Studio",
     "WhaleChao/Rapid-MLX",
@@ -286,6 +290,7 @@
     "WhaleChao/digital-oracle",
     "WhaleChao/distributed-llama",
     "WhaleChao/dsnote",
+    "WhaleChao/ekko-studio",
     "WhaleChao/everyinfra-agent-plugins",
     "WhaleChao/excel-mcp-server",
     "WhaleChao/exllamav3",
@@ -432,9 +437,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-24T08:54:57.965499+00:00",
+      "checked_at": "2026-12-25T09:04:29.785257+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "809ba2a00616ce115942e172142da90bec61fdaf",
+      "upstream_sha": "47cf81aae58ecbd4d4b5ee049e7c9a996ef810bc",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -1060,6 +1065,7 @@
         "tests/test_shot_relationships.py",
         "tests/test_silence_ripple.py",
         "tests/test_silent_param_acceptance.py",
+        "tests/test_sound_density.py",
         "tests/test_spec_lint_wiring.py",
         "tests/test_structural_diff.py",
         "tests/test_subtitle_live.py",
@@ -1088,7 +1094,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-24T08:59:41.448707+00:00",
+      "checked_at": "2026-12-25T09:09:17.872119+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1102,9 +1108,9 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-24T08:56:52.244768+00:00",
+      "checked_at": "2026-12-25T09:06:25.145725+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
-      "upstream_sha": "a7649879815b0c1b38636f52b619f7308bdba99c",
+      "upstream_sha": "204509fe15ddfe0c6b2bcce26ae6733bf9c0ea9a",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
