@@ -100,7 +100,7 @@
     "WhaleChao/StartLux-Decision": "Open decision models from 0.8B to 27B: a calibrated probability for every option in one pass, and a short thought only when unsure. Engine for vLLM, l…",
     "WhaleChao/TradingAgents-astock": "A股多Agent投研框架 — 适配A股数据源(龙虎榜/游资/解禁等)，7位分析师基于A股规则的辩论决策，基于TradingAgents深度改造，适配大A。A-share multi-agent investment research framework — 7 AI analysts, bull/b…",
     "WhaleChao/learn-claude-code": "Bash is all you need - A nano claude code–like 「agent harness」, built from 0 to 1",
-    "WhaleChao/ffmpeg-skill": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, capt…",
+    "WhaleChao/ffmpeg-skill": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out…",
     "WhaleChao/geti": "Build, train, optimize, and run computer vision models locally, from raw images to live inference. Open source, optimized for Intel® XPU (CUDA also su…",
     "WhaleChao/kordoc": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 ／ Korean documents for …",
     "WhaleChao/whisper-flow": "Whisper-Flow is a framework designed to enable real-time transcription of audio content using OpenAI’s Whisper model. Rather than processing entire fi…",
@@ -140,7 +140,7 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "Official EveryInfra Remote MCP Server & Agent Plugin: social media scraping, e-commerce, maps & web search across 171 platforms (1,753 structured APIs…",
+    "WhaleChao/everyinfra-agent-plugins": "Official EveryInfra Remote MCP Server & Agent Plugin: Data APIs & SEO/GEO across 176 platforms (1,818 structured endpoints, USD from $0.56/1K) + 17 AI…",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
     "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
@@ -175,7 +175,9 @@
     "WhaleChao/mainplane": "Open-source AI agent harness: Mainplane lets you orchestrate bots with your own subscriptions, run them on your own machines, and access them on your …",
     "WhaleChao/usb-rea": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server…",
     "WhaleChao/Cybermes": "Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning skills, and multi-model LLM orc…",
-    "WhaleChao/Panache": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn…"
+    "WhaleChao/Panache": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn…",
+    "WhaleChao/Lightswind-UI-Library": "Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and l…",
+    "WhaleChao/video-to-markdown": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -231,6 +233,7 @@
     "WhaleChao/KiCAD-MCP-Server",
     "WhaleChao/LazyLLM",
     "WhaleChao/LightAgent",
+    "WhaleChao/Lightswind-UI-Library",
     "WhaleChao/LobsterAI",
     "WhaleChao/MOSS-Transcribe-Diarize",
     "WhaleChao/MROffice",
@@ -316,6 +319,7 @@
     "WhaleChao/jupyter-mcp-server",
     "WhaleChao/kapitsa",
     "WhaleChao/keeper.sh",
+    "WhaleChao/kelvin",
     "WhaleChao/kordoc",
     "WhaleChao/korean-law-mcp",
     "WhaleChao/kvcached",
@@ -385,6 +389,7 @@
     "WhaleChao/trnrt",
     "WhaleChao/typewhisper-mac",
     "WhaleChao/usb-rea",
+    "WhaleChao/video-to-markdown",
     "WhaleChao/vllm-mlx",
     "WhaleChao/vocalinux",
     "WhaleChao/waku-agent",
@@ -437,9 +442,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-25T09:04:29.785257+00:00",
+      "checked_at": "2026-12-26T08:43:45.737943+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "47cf81aae58ecbd4d4b5ee049e7c9a996ef810bc",
+      "upstream_sha": "075e1cbc86a39b0735262b7474bed676a449a52a",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -1094,7 +1099,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-25T09:09:17.872119+00:00",
+      "checked_at": "2026-12-26T08:48:31.129135+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1108,13 +1113,14 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-25T09:06:25.145725+00:00",
+      "checked_at": "2026-12-26T08:45:44.300334+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "204509fe15ddfe0c6b2bcce26ae6733bf9c0ea9a",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
+      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
