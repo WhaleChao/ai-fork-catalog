@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-26T08:49:28+00:00",
+  "checked_at": "2026-12-27T08:57:56+00:00",
   "mode": "daily",
-  "owned_public_forks": 338,
+  "owned_public_forks": 341,
   "owned_public_projects": 12,
-  "owned_public_repositories": 350,
+  "owned_public_repositories": 353,
   "created": 3,
   "created_repositories": [
-    "WhaleChao/video-to-markdown",
-    "WhaleChao/Lightswind-UI-Library",
-    "WhaleChao/kelvin"
+    "WhaleChao/pdfctx",
+    "WhaleChao/droidpod",
+    "WhaleChao/x-reader"
   ],
   "bootstrap_created_total": 30,
   "sync_issues": 4,
@@ -95,6 +95,7 @@
     "WhaleChao/distributed-llama": "已停用繼承的 Actions",
     "WhaleChao/django-modeltranslation": "已停用繼承的 Actions",
     "WhaleChao/Douyin_TikTok_Download_API": "已停用繼承的 Actions",
+    "WhaleChao/droidpod": "已停用繼承的 Actions",
     "WhaleChao/dsnote": "已停用繼承的 Actions",
     "WhaleChao/ebook-treasure-chest": "已停用繼承的 Actions",
     "WhaleChao/Edge0": "已停用繼承的 Actions",
@@ -252,6 +253,7 @@
     "WhaleChao/PaddleOCR": "已停用繼承的 Actions",
     "WhaleChao/Panache": "已停用繼承的 Actions",
     "WhaleChao/parallax": "已停用繼承的 Actions",
+    "WhaleChao/pdfctx": "已停用繼承的 Actions",
     "WhaleChao/PDFMathTranslate": "已停用繼承的 Actions",
     "WhaleChao/pg-aiguide": "已停用繼承的 Actions",
     "WhaleChao/PhoneClaw": "已停用繼承的 Actions",
@@ -344,6 +346,7 @@
     "WhaleChao/whisperX": "已停用繼承的 Actions",
     "WhaleChao/WinShun": "已停用繼承的 Actions",
     "WhaleChao/worldmonitor": "已停用繼承的 Actions",
+    "WhaleChao/x-reader": "已停用繼承的 Actions",
     "WhaleChao/x64dbg-mcp-server": "已停用繼承的 Actions",
     "WhaleChao/xerj": "已停用繼承的 Actions",
     "WhaleChao/xllm": "已停用繼承的 Actions",
@@ -353,9 +356,9 @@
   },
   "conflict_recovery": {
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-26T08:43:45.737943+00:00",
+      "checked_at": "2026-12-27T08:52:20.828849+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "075e1cbc86a39b0735262b7474bed676a449a52a",
+      "upstream_sha": "805889e60f0e12e1aa53eba49d495b5e77d82ac2",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -524,6 +527,7 @@
         "resolve-advanced/test/editorial.test.mjs",
         "resolve-advanced/test/events-to-assemble.test.mjs",
         "resolve-advanced/test/extract-frames.test.mjs",
+        "resolve-advanced/test/fairlight-row-selection.test.mjs",
         "resolve-advanced/test/fixtures/E107_resolve_fades.xml",
         "resolve-advanced/test/fixtures/E110_resolve_color_generators.xml",
         "resolve-advanced/test/fixtures/E112_resolve_ftw_export.xml",
@@ -916,6 +920,7 @@
         "tests/test_granular_media_pool_clip_ids.py",
         "tests/test_granular_safe_dir.py",
         "tests/test_granular_tool_annotations.py",
+        "tests/test_headless_runtime.py",
         "tests/test_image_qc.py",
         "tests/test_image_tool_structured_output.py",
         "tests/test_import.py",
@@ -966,6 +971,7 @@
         "tests/test_release_surface_drift.py",
         "tests/test_render_verify_output.py",
         "tests/test_resolve2104_preset_actions.py",
+        "tests/test_resolve211_multicam.py",
         "tests/test_resolve21_actions.py",
         "tests/test_resolve_bridge.py",
         "tests/test_resolve_busy.py",
@@ -1010,7 +1016,7 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-26T08:45:44.300334+00:00",
+      "checked_at": "2026-12-27T08:54:14.235221+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "204509fe15ddfe0c6b2bcce26ae6733bf9c0ea9a",
       "upstream": "synchopate/llama-modchip",
@@ -1024,7 +1030,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-26T08:48:31.129135+00:00",
+      "checked_at": "2026-12-27T08:57:03.342078+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",

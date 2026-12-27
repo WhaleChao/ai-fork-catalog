@@ -140,7 +140,7 @@
     "WhaleChao/worldmonitor": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and countr…",
     "WhaleChao/search2ai": "Self-hosted search gateway for AI agents. Unified search, news and page extraction with provider fallback. REST API, MCP server and TypeScript library…",
     "WhaleChao/blender-plugin": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-l…",
-    "WhaleChao/everyinfra-agent-plugins": "Official EveryInfra Remote MCP Server & Agent Plugin: Data APIs & SEO/GEO across 176 platforms (1,818 structured endpoints, USD from $0.56/1K) + 17 AI…",
+    "WhaleChao/everyinfra-agent-plugins": "Official EveryInfra Remote MCP Server & Agent Plugin: Data APIs & SEO/GEO across 176 platforms (1,820 structured endpoints, USD from $0.56/1K) + 17 AI…",
     "WhaleChao/WinShun": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file searc…",
     "WhaleChao/agent-landing-zone": "Enterprise-grade landing zone for AI agent applications on Azure. Deploy the secure infrastructure, the agent app, or both — built on Microsoft Foundr…",
     "WhaleChao/blender-ai-mcp-addon-1": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Bl…",
@@ -177,7 +177,8 @@
     "WhaleChao/Cybermes": "Autonomous Offensive Security, Bug Bounty & Red Teaming Agent Framework powered by Hermes Agent, specialized reasoning skills, and multi-model LLM orc…",
     "WhaleChao/Panache": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn…",
     "WhaleChao/Lightswind-UI-Library": "Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and l…",
-    "WhaleChao/video-to-markdown": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no…"
+    "WhaleChao/video-to-markdown": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no…",
+    "WhaleChao/pdfctx": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP serve…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -292,6 +293,7 @@
     "WhaleChao/dbhub",
     "WhaleChao/digital-oracle",
     "WhaleChao/distributed-llama",
+    "WhaleChao/droidpod",
     "WhaleChao/dsnote",
     "WhaleChao/ekko-studio",
     "WhaleChao/everyinfra-agent-plugins",
@@ -362,6 +364,7 @@
     "WhaleChao/ouroboros",
     "WhaleChao/overlay-translator",
     "WhaleChao/parallax",
+    "WhaleChao/pdfctx",
     "WhaleChao/pg-aiguide",
     "WhaleChao/pluely",
     "WhaleChao/pydantic-deepagents",
@@ -398,6 +401,7 @@
     "WhaleChao/whisper-ctranslate2",
     "WhaleChao/whisper-flow",
     "WhaleChao/worldmonitor",
+    "WhaleChao/x-reader",
     "WhaleChao/x64dbg-mcp-server",
     "WhaleChao/xerj",
     "WhaleChao/xllm"
@@ -442,9 +446,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-26T08:43:45.737943+00:00",
+      "checked_at": "2026-12-27T08:52:20.828849+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "075e1cbc86a39b0735262b7474bed676a449a52a",
+      "upstream_sha": "805889e60f0e12e1aa53eba49d495b5e77d82ac2",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -613,6 +617,7 @@
         "resolve-advanced/test/editorial.test.mjs",
         "resolve-advanced/test/events-to-assemble.test.mjs",
         "resolve-advanced/test/extract-frames.test.mjs",
+        "resolve-advanced/test/fairlight-row-selection.test.mjs",
         "resolve-advanced/test/fixtures/E107_resolve_fades.xml",
         "resolve-advanced/test/fixtures/E110_resolve_color_generators.xml",
         "resolve-advanced/test/fixtures/E112_resolve_ftw_export.xml",
@@ -1005,6 +1010,7 @@
         "tests/test_granular_media_pool_clip_ids.py",
         "tests/test_granular_safe_dir.py",
         "tests/test_granular_tool_annotations.py",
+        "tests/test_headless_runtime.py",
         "tests/test_image_qc.py",
         "tests/test_image_tool_structured_output.py",
         "tests/test_import.py",
@@ -1055,6 +1061,7 @@
         "tests/test_release_surface_drift.py",
         "tests/test_render_verify_output.py",
         "tests/test_resolve2104_preset_actions.py",
+        "tests/test_resolve211_multicam.py",
         "tests/test_resolve21_actions.py",
         "tests/test_resolve_bridge.py",
         "tests/test_resolve_busy.py",
@@ -1099,7 +1106,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-26T08:48:31.129135+00:00",
+      "checked_at": "2026-12-27T08:57:03.342078+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1113,7 +1120,7 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-26T08:45:44.300334+00:00",
+      "checked_at": "2026-12-27T08:54:14.235221+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "204509fe15ddfe0c6b2bcce26ae6733bf9c0ea9a",
       "upstream": "synchopate/llama-modchip",
