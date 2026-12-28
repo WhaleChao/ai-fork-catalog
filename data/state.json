@@ -178,7 +178,8 @@
     "WhaleChao/Panache": "「予你勇气，写你所想」Design and export handwritten pages with your choice of paper, ink, and layout, through a local MCP server with AI assistants. Panache turn…",
     "WhaleChao/Lightswind-UI-Library": "Animated React and Tailwind CSS components, blocks and templates. 340+ components (210+ free, MIT): 3D, WebGL backgrounds, text effects, cursors and l…",
     "WhaleChao/video-to-markdown": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no…",
-    "WhaleChao/pdfctx": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP serve…"
+    "WhaleChao/pdfctx": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP serve…",
+    "WhaleChao/tinyasr": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size…"
   },
   "bootstrap_created": [
     "WhaleChao/mlx",
@@ -313,6 +314,7 @@
     "WhaleChao/harnessrouter",
     "WhaleChao/hyprwhspr",
     "WhaleChao/inference",
+    "WhaleChao/inferrax",
     "WhaleChao/innovation-lab-examples",
     "WhaleChao/jadx-ai-mcp",
     "WhaleChao/java-sdk",
@@ -380,12 +382,14 @@
     "WhaleChao/speech-swift",
     "WhaleChao/spiceai",
     "WhaleChao/splash",
+    "WhaleChao/ssh-mcp-server",
     "WhaleChao/stackql",
     "WhaleChao/tabularis",
     "WhaleChao/terravision",
     "WhaleChao/thClaws",
     "WhaleChao/time-to-first-token",
     "WhaleChao/tiny-vllm",
+    "WhaleChao/tinyasr",
     "WhaleChao/toolhive",
     "WhaleChao/tradingview-mcp",
     "WhaleChao/transcribe-anything",
@@ -446,9 +450,9 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-27T08:52:20.828849+00:00",
+      "checked_at": "2026-12-28T09:51:37.951027+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "805889e60f0e12e1aa53eba49d495b5e77d82ac2",
+      "upstream_sha": "4014767b00cbcf9d2133353722a17bd6afa9aa5b",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
@@ -969,6 +973,8 @@
         "tests/test_apply_trace_plan.py",
         "tests/test_audio_fairlight_probe.py",
         "tests/test_auto_sync_audio.py",
+        "tests/test_batch_cli.py",
+        "tests/test_beat_detection.py",
         "tests/test_bool_param_coercion.py",
         "tests/test_brain_edits.py",
         "tests/test_bridge_metrics.py",
@@ -1067,6 +1073,7 @@
         "tests/test_resolve_busy.py",
         "tests/test_resolve_headless_script.py",
         "tests/test_resolve_probe.py",
+        "tests/test_review_annotation_probe.py",
         "tests/test_ripple_insert.py",
         "tests/test_sampling_modes.py",
         "tests/test_script_plugin.py",
@@ -1106,7 +1113,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-27T08:57:03.342078+00:00",
+      "checked_at": "2026-12-28T09:56:28.895871+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1120,7 +1127,7 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-27T08:54:14.235221+00:00",
+      "checked_at": "2026-12-28T09:53:38.330242+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "204509fe15ddfe0c6b2bcce26ae6733bf9c0ea9a",
       "upstream": "synchopate/llama-modchip",
@@ -1132,6 +1139,46 @@
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
       "retryable": false
+    },
+    "WhaleChao/crosspaste-desktop": {
+      "checked_at": "2026-12-28T09:51:22.193486+00:00",
+      "original_sha": "da63ddb44749b31fd7036547aa6721ca3a00d6a6",
+      "upstream_sha": "3a96d133a25f5304353be96f853ad95a313a7254",
+      "upstream": "CrossPaste/crosspaste-desktop",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/da63ddb44749b31fd7036547aa6721ca3a00d6a6",
+      "backup_url": "https://github.com/WhaleChao/crosspaste-desktop/tree/backup/auto-sync/da63ddb44749b31fd7036547aa6721ca3a00d6a6",
+      "conflict_files": [
+        "CLAUDE.md",
+        "apps/macos/Tests/CrossPasteTests/CrossPasteTestSupport.swift",
+        "crates/crosspaste-app/schemas/state.v1.schema.json",
+        "crates/crosspaste-app/src/app_module/mod.rs",
+        "crates/crosspaste-app/src/cli/api.rs",
+        "crates/crosspaste-app/src/service_host.rs",
+        "crates/crosspaste-app/src/state.rs",
+        "crates/crosspaste-app/tests/cli_manual_pair_e2e.rs",
+        "crates/crosspaste-cli/src/commands/mod.rs",
+        "crates/crosspaste-cli/tests/cli_server_e2e.rs",
+        "crates/crosspaste-ui-core/src/devices/service.rs",
+        "crates/crosspaste-ui-core/src/i18n.rs"
+      ],
+      "merge_commit": "54fb25bea97b621d3127df188ea5e8a4439d6137",
+      "resolved_files": [
+        "CLAUDE.md",
+        "apps/macos/Tests/CrossPasteTests/CrossPasteTestSupport.swift",
+        "crates/crosspaste-app/schemas/state.v1.schema.json",
+        "crates/crosspaste-app/src/app_module/mod.rs",
+        "crates/crosspaste-app/src/cli/api.rs",
+        "crates/crosspaste-app/src/service_host.rs",
+        "crates/crosspaste-app/src/state.rs",
+        "crates/crosspaste-app/tests/cli_manual_pair_e2e.rs",
+        "crates/crosspaste-cli/src/commands/mod.rs",
+        "crates/crosspaste-cli/tests/cli_server_e2e.rs",
+        "crates/crosspaste-ui-core/src/devices/service.rs",
+        "crates/crosspaste-ui-core/src/i18n.rs"
+      ],
+      "status": "merged",
+      "commit_url": "https://github.com/WhaleChao/crosspaste-desktop/commit/54fb25bea97b621d3127df188ea5e8a4439d6137"
     }
   }
 }
