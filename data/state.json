@@ -112,7 +112,7 @@
     "WhaleChao/AssetOpsBench": "AssetOpsBench - Industry 4.0: A unified benchmark and framework for building, orchestrating, and evaluating domain-specific AI agents for Industry 4.0…",
     "WhaleChao/mlx-tune": "Fine-tune LLMs on your Mac with Apple Silicon. SFT, DPO, GRPO, Vision, TTS, STT, Embedding, and OCR fine-tuning — natively on MLX. Unsloth-compatible …",
     "WhaleChao/cicada": "知了 Cicada · 任何会议和直播的实时字幕、同声传译、AI 会议纪要，Mac、Windows、Linux、Android 免费开源。Live subtitles, interpreting and meeting notes for any call or stream, on Mac, Wi…",
-    "WhaleChao/omniget": "The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, C…",
+    "WhaleChao/omniget": "Free, open-source video downloader, download manager and yt-dlp GUI for Windows, macOS and Linux: YouTube, Instagram, TikTok, music, torrents and the …",
     "WhaleChao/OpenOats": "A beautiful, minimal meeting recorder for Mac. Press Start, and after Stop you get Notes and a transcript in one markdown file. On-device, free and op…",
     "WhaleChao/Rapid-MLX": "Rapid-MLX is an open-source (Apache 2.0) OpenAI- and Anthropic-compatible LLM inference server for Apple Silicon, built on MLX, focused on reliable to…",
     "WhaleChao/osaurus": "Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built…",
@@ -163,7 +163,7 @@
     "WhaleChao/Qwen4-Max-Astra": "🚀 Qwen4-Max-Astra (Formosa Edition) 🇹🇼 — Traditional Chinese Uncensored Qwen4-35B-A3B for 8 GB GPUs ／ 4.5×–6.1× Faster Decode (17.7→147 tok/s), 9.2× P…",
     "WhaleChao/AutoRAG": "Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack,…",
     "WhaleChao/Awwwards-mcp": "Free, open-source MCP server that gives AI coding agents (Claude Code, Codex, Cursor, OpenCode, ZCode…) design inspiration from award-winning websites…",
-    "WhaleChao/fast-anything": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agen…",
+    "WhaleChao/fast-anything": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
     "WhaleChao/Unreal_mcp": "EngineWire: an MCP server and Unreal Editor plugin that let AI assistants build in Unreal Engine 5.0-5.9: levels, Blueprints, UI, materials, effects a…",
     "WhaleChao/FinanceToolkit": "Transparent, open-source financial analysis in Python with 1,400+ metrics for ratios, valuation models, risk, performance, technical indicators, optio…",
     "WhaleChao/shift": "Open-source coding agent harness. Run competing patches in parallel, design tests independently, and compare diffs in Git worktrees. CLI, MCP server, …",
@@ -248,6 +248,7 @@
     "WhaleChao/MOSS-Transcribe-Diarize",
     "WhaleChao/MROffice",
     "WhaleChao/MTools",
+    "WhaleChao/MayaEngine",
     "WhaleChao/MobileBuildMCP",
     "WhaleChao/OTel",
     "WhaleChao/Observer",
@@ -466,13 +467,14 @@
       "retryable": false
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2026-12-31T09:29:08.428605+00:00",
+      "checked_at": "2027-01-01T09:49:54.260029+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "upstream_sha": "489fd19daadcae7ae007031556fbf01fd53b8f92",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
+      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -1129,7 +1131,7 @@
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2026-12-31T09:34:11.257368+00:00",
+      "checked_at": "2027-01-01T09:54:47.455641+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1143,42 +1145,49 @@
       "retryable": false
     },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2026-12-31T09:31:12.028461+00:00",
+      "checked_at": "2027-01-01T09:51:49.255149+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
-      "upstream_sha": "22849aa261cf0192f1d4fc6fa9de5864471ffd6e",
+      "upstream_sha": "4c10e9f71d4f33e388064eb641700b68a5c0719f",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
-      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
       "retryable": false
     },
     "WhaleChao/crosspaste-desktop": {
-      "checked_at": "2026-12-31T09:28:51.760871+00:00",
-      "original_sha": "c9d161776e4eece0c16507ea7cb36c079f8bb6b5",
-      "upstream_sha": "6bcfd668254e2907523ca1df38d9bcebfa77a99d",
+      "checked_at": "2027-01-01T09:49:38.036256+00:00",
+      "original_sha": "756fadaa27b565eaebddc1073fc20579f38a5113",
+      "upstream_sha": "65dfe71a460627f916e9ed479b085fb28d3c608c",
       "upstream": "CrossPaste/crosspaste-desktop",
       "branch": "main",
-      "backup_branch": "backup/auto-sync/c9d161776e4eece0c16507ea7cb36c079f8bb6b5",
-      "backup_url": "https://github.com/WhaleChao/crosspaste-desktop/tree/backup/auto-sync/c9d161776e4eece0c16507ea7cb36c079f8bb6b5",
+      "backup_branch": "backup/auto-sync/756fadaa27b565eaebddc1073fc20579f38a5113",
+      "backup_url": "https://github.com/WhaleChao/crosspaste-desktop/tree/backup/auto-sync/756fadaa27b565eaebddc1073fc20579f38a5113",
       "conflict_files": [
-        "crates/crosspaste-app/src/cli/api.rs",
-        "crates/crosspaste-app/src/cli/mod.rs",
-        "crates/crosspaste-cli/tests/cli_server_e2e.rs",
-        "crates/crosspaste-ui-core/src/lib.rs"
+        "apps/macos/Tests/CrossPasteTests/TestHostDefaults.swift",
+        "crates/crosspaste-app/src/secure.rs",
+        "crates/crosspaste-app/src/state.rs",
+        "crates/crosspaste-plugin/src/compatibility.rs",
+        "crates/crosspaste-plugin/src/lib.rs",
+        "crates/crosspaste-plugin/src/repository.rs",
+        "crates/crosspaste-plugin/src/runner.rs",
+        "crates/crosspaste-ui-core/src/i18n.rs"
       ],
-      "merge_commit": "756fadaa27b565eaebddc1073fc20579f38a5113",
+      "merge_commit": "b4174cd3e7ede5a1bb27f206e16217a598d7b17a",
       "resolved_files": [
-        "crates/crosspaste-app/src/cli/api.rs",
-        "crates/crosspaste-app/src/cli/mod.rs",
-        "crates/crosspaste-cli/tests/cli_server_e2e.rs",
-        "crates/crosspaste-ui-core/src/lib.rs"
+        "apps/macos/Tests/CrossPasteTests/TestHostDefaults.swift",
+        "crates/crosspaste-app/src/secure.rs",
+        "crates/crosspaste-app/src/state.rs",
+        "crates/crosspaste-plugin/src/compatibility.rs",
+        "crates/crosspaste-plugin/src/lib.rs",
+        "crates/crosspaste-plugin/src/repository.rs",
+        "crates/crosspaste-plugin/src/runner.rs",
+        "crates/crosspaste-ui-core/src/i18n.rs"
       ],
       "status": "merged",
-      "commit_url": "https://github.com/WhaleChao/crosspaste-desktop/commit/756fadaa27b565eaebddc1073fc20579f38a5113"
+      "commit_url": "https://github.com/WhaleChao/crosspaste-desktop/commit/b4174cd3e7ede5a1bb27f206e16217a598d7b17a"
     },
     "WhaleChao/laya": {
       "checked_at": "2026-12-29T09:37:29.858840+00:00",
