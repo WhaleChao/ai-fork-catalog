@@ -1,16 +1,14 @@
 {
-  "checked_at": "2027-01-01T09:55:42+00:00",
+  "checked_at": "2027-01-02T09:17:09+00:00",
   "mode": "daily",
   "owned_public_forks": 354,
   "owned_public_projects": 12,
   "owned_public_repositories": 366,
-  "created": 1,
-  "created_repositories": [
-    "WhaleChao/MayaEngine"
-  ],
+  "created": 0,
+  "created_repositories": [],
   "bootstrap_created_total": 30,
-  "sync_issues": 4,
-  "sync_conflicts": 3,
+  "sync_issues": 5,
+  "sync_conflicts": 4,
   "sync_errors": 1,
   "sync_skipped": 3,
   "token_permission_issues": [],
@@ -301,7 +299,7 @@
     "WhaleChao/sglang": "已停用繼承的 Actions",
     "WhaleChao/sherpa-onnx": "已停用繼承的 Actions",
     "WhaleChao/shift": "已停用繼承的 Actions",
-    "WhaleChao/shimmy": "保留 Actions：含 14 個獨立提交",
+    "WhaleChao/shimmy": "保留 Actions：含 15 個獨立提交",
     "WhaleChao/skills": "已停用繼承的 Actions",
     "WhaleChao/solomd": "已停用繼承的 Actions",
     "WhaleChao/speech-swift": "已停用繼承的 Actions",
@@ -367,46 +365,35 @@
   },
   "conflict_recovery": {
     "WhaleChao/crosspaste-desktop": {
-      "checked_at": "2027-01-01T09:49:38.036256+00:00",
-      "original_sha": "756fadaa27b565eaebddc1073fc20579f38a5113",
-      "upstream_sha": "65dfe71a460627f916e9ed479b085fb28d3c608c",
+      "checked_at": "2027-01-02T09:10:59.838822+00:00",
+      "original_sha": "b4174cd3e7ede5a1bb27f206e16217a598d7b17a",
+      "upstream_sha": "b82529365a5255ce2ca0cd6975d3619fd357670b",
       "upstream": "CrossPaste/crosspaste-desktop",
       "branch": "main",
-      "backup_branch": "backup/auto-sync/756fadaa27b565eaebddc1073fc20579f38a5113",
-      "backup_url": "https://github.com/WhaleChao/crosspaste-desktop/tree/backup/auto-sync/756fadaa27b565eaebddc1073fc20579f38a5113",
+      "backup_branch": "backup/auto-sync/b4174cd3e7ede5a1bb27f206e16217a598d7b17a",
+      "backup_url": "https://github.com/WhaleChao/crosspaste-desktop/tree/backup/auto-sync/b4174cd3e7ede5a1bb27f206e16217a598d7b17a",
       "conflict_files": [
-        "apps/macos/Tests/CrossPasteTests/TestHostDefaults.swift",
-        "crates/crosspaste-app/src/secure.rs",
-        "crates/crosspaste-app/src/state.rs",
-        "crates/crosspaste-plugin/src/compatibility.rs",
-        "crates/crosspaste-plugin/src/lib.rs",
-        "crates/crosspaste-plugin/src/repository.rs",
-        "crates/crosspaste-plugin/src/runner.rs",
-        "crates/crosspaste-ui-core/src/i18n.rs"
+        "crates/crosspaste-app/src/app_module/control.rs",
+        "crates/crosspaste-app/src/cli/routing.rs",
+        "crates/crosspaste-app/tests/cli_manual_pair_e2e.rs"
       ],
-      "merge_commit": "b4174cd3e7ede5a1bb27f206e16217a598d7b17a",
+      "merge_commit": "1fe356335cca0fe60a253bca842d2d24d7138871",
       "resolved_files": [
-        "apps/macos/Tests/CrossPasteTests/TestHostDefaults.swift",
-        "crates/crosspaste-app/src/secure.rs",
-        "crates/crosspaste-app/src/state.rs",
-        "crates/crosspaste-plugin/src/compatibility.rs",
-        "crates/crosspaste-plugin/src/lib.rs",
-        "crates/crosspaste-plugin/src/repository.rs",
-        "crates/crosspaste-plugin/src/runner.rs",
-        "crates/crosspaste-ui-core/src/i18n.rs"
+        "crates/crosspaste-app/src/app_module/control.rs",
+        "crates/crosspaste-app/src/cli/routing.rs",
+        "crates/crosspaste-app/tests/cli_manual_pair_e2e.rs"
       ],
       "status": "merged",
-      "commit_url": "https://github.com/WhaleChao/crosspaste-desktop/commit/b4174cd3e7ede5a1bb27f206e16217a598d7b17a"
+      "commit_url": "https://github.com/WhaleChao/crosspaste-desktop/commit/1fe356335cca0fe60a253bca842d2d24d7138871"
     },
     "WhaleChao/davinci-resolve-mcp": {
-      "checked_at": "2027-01-01T09:49:54.260029+00:00",
+      "checked_at": "2027-01-02T09:11:16.021440+00:00",
       "original_sha": "41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "upstream_sha": "489fd19daadcae7ae007031556fbf01fd53b8f92",
+      "upstream_sha": "ed94d85c583d6b02a2552ad19a8280b9b0d77022",
       "upstream": "samuelgursky/davinci-resolve-mcp",
       "branch": "main",
       "backup_branch": "backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
       "backup_url": "https://github.com/WhaleChao/davinci-resolve-mcp/tree/backup/auto-sync/41ed6f85070d08c7b4aacea7a8d0e5d50fdcb7eb",
-      "unchanged_conflict": true,
       "conflict_files": [
         ".agents/skills/resolve-audio/SKILL.md",
         ".agents/skills/resolve-conform/SKILL.md",
@@ -1062,21 +1049,59 @@
       "reason": "二進位檔案衝突，保留原分支供人工檢查",
       "retryable": false
     },
+    "WhaleChao/everyinfra-agent-plugins": {
+      "checked_at": "2027-01-02T09:11:38.720537+00:00",
+      "original_sha": "5d992fd2b81afd10338e9c584a05fd75e1469a63",
+      "upstream_sha": "d9c776a084d8608ccc93ad899324febf2fee0682",
+      "upstream": "everyinfra/everyinfra-agent-plugins",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/5d992fd2b81afd10338e9c584a05fd75e1469a63",
+      "backup_url": "https://github.com/WhaleChao/everyinfra-agent-plugins/tree/backup/auto-sync/5d992fd2b81afd10338e9c584a05fd75e1469a63",
+      "conflict_files": [],
+      "status": "deferred",
+      "reason": "沒有單一共同祖先，保留原分支供人工檢查",
+      "retryable": false
+    },
+    "WhaleChao/laya": {
+      "checked_at": "2027-01-02T09:13:03.453104+00:00",
+      "original_sha": "13ca155cd925aa64a86310f687e5e5266c8a7a6e",
+      "upstream_sha": "15546aa3ef325fce31a319b7169f49b3bfb6047e",
+      "upstream": "NandhaKishorM/laya",
+      "branch": "main",
+      "backup_branch": "backup/auto-sync/13ca155cd925aa64a86310f687e5e5266c8a7a6e",
+      "backup_url": "https://github.com/WhaleChao/laya/tree/backup/auto-sync/13ca155cd925aa64a86310f687e5e5266c8a7a6e",
+      "conflict_files": [
+        "README.md",
+        "laya/__init__.py",
+        "nix/package.nix",
+        "pyproject.toml"
+      ],
+      "merge_commit": "1e31ac422e2c636402584e50fc8553fded809b79",
+      "resolved_files": [
+        "README.md",
+        "laya/__init__.py",
+        "nix/package.nix",
+        "pyproject.toml"
+      ],
+      "status": "merged",
+      "commit_url": "https://github.com/WhaleChao/laya/commit/1e31ac422e2c636402584e50fc8553fded809b79"
+    },
     "WhaleChao/llama-modchip": {
-      "checked_at": "2027-01-01T09:51:49.255149+00:00",
+      "checked_at": "2027-01-02T09:13:23.222742+00:00",
       "original_sha": "0a679120b62b2db6f024db7ef67ff356867a7315",
       "upstream_sha": "4c10e9f71d4f33e388064eb641700b68a5c0719f",
       "upstream": "synchopate/llama-modchip",
       "branch": "main",
       "backup_branch": "backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
       "backup_url": "https://github.com/WhaleChao/llama-modchip/tree/backup/auto-sync/0a679120b62b2db6f024db7ef67ff356867a7315",
+      "unchanged_conflict": true,
       "conflict_files": [],
       "status": "deferred",
       "reason": "沒有單一共同祖先，保留原分支供人工檢查",
       "retryable": false
     },
     "WhaleChao/tradingview-mcp": {
-      "checked_at": "2027-01-01T09:54:47.455641+00:00",
+      "checked_at": "2027-01-02T09:16:18.289231+00:00",
       "original_sha": "c442b0dcff6259fe4db87e0eb658b729de7a3aba",
       "upstream_sha": "898ccd33fcefedd9df80b4bc111e35a81adc8938",
       "upstream": "atilaahmettaner/tradingmcp",
@@ -1090,9 +1115,10 @@
       "retryable": false
     }
   },
-  "auto_merged_conflicts": 1,
+  "auto_merged_conflicts": 2,
   "issues": [
     "同步 WhaleChao/davinci-resolve-mcp：需處理：合併衝突（保留原分支；二進位檔案衝突，保留原分支供人工檢查）",
+    "同步 WhaleChao/everyinfra-agent-plugins：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）",
     "同步 WhaleChao/llama-modchip：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）",
     "同步 WhaleChao/Qwen4-Max-Astra：需處理：Actions 分類失敗，未同步：HTTP 404 No common ancestor between chang416:main and main.",
     "同步 WhaleChao/tradingview-mcp：需處理：合併衝突（保留原分支；沒有單一共同祖先，保留原分支供人工檢查）"
